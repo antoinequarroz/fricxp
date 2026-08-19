@@ -1,0 +1,6 @@
+appId: ch.antoinequarroz.fricxp
+---
+- launchApp:
+    clearState: true
+- assertVisible: "Niveau"
+- assertVisible: "7"

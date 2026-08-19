@@ -1,0 +1,60 @@
+{
+  "app": { "nom": "FricXp", "promesse": "Level up your money." },
+  "accueil": {
+    "salutation": "Bonsoir Antoine",
+    "titre": "Ton argent progresse."
+  },
+  "niveau": {
+    "libelle": "Niveau",
+    "accessibilite": "Niveau financier {{niveau}}",
+    "progression": "Progression du niveau",
+    "xp": "{{actuel}} / {{cible}} XP",
+    "encouragement": "Plus que 260 XP avant le niveau 8. Tu avances à ton rythme."
+  },
+  "mission": {
+    "section": "Ta prochaine mission",
+    "type": "Mission du mois",
+    "titre": "Économise 200 CHF ce mois-ci",
+    "description": "Chaque versement compte, même les plus petits.",
+    "progression": "Progression",
+    "montant": "{{actuel}} / {{cible}} CHF",
+    "recompense": "+{{xp}} XP",
+    "action": "Ajouter une progression",
+    "confirmation": "Bravo, ta progression est enregistrée."
+  },
+  "resume": {
+    "epargne": "Épargné ce mois",
+    "epargneValeur": "145 CHF",
+    "streak": "Série en cours",
+    "streakValeur": "{{jours}} jours"
+  },
+  "etats": {
+    "chargement": "Chargement…",
+    "vide": {
+      "titre": "Prêt pour un premier pas ?",
+      "corps": "Ta progression apparaîtra ici après ta première action."
+    },
+    "erreur": {
+      "titre": "Un obstacle, pas un échec",
+      "corps": "Vérifie ta connexion, puis réessaie tranquillement.",
+      "reessayer": "Réessayer"
+    },
+    "horsLigne": {
+      "titre": "Tu es hors ligne",
+      "corps": "Les informations affichées peuvent ne pas être à jour."
+    }
+  },
+  "auth": {
+    "connexion": "Connexion",
+    "seConnecter": "Se connecter",
+    "seDeconnecter": "Se déconnecter",
+    "email": "Adresse e-mail",
+    "motdepasse": "Mot de passe",
+    "supprimerCompte": "Supprimer mon compte"
+  },
+  "abonnement": {
+    "titre": "FricXp Pro",
+    "gerer": "Gérer mon abonnement",
+    "restaurer": "Restaurer mes achats"
+  }
+}
