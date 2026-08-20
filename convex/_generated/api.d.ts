@@ -8,10 +8,14 @@
  * @module
  */
 
+import type * as abonnements from "../abonnements.js";
 import type * as auth from "../auth.js";
 import type * as budgets from "../budgets.js";
 import type * as categories from "../categories.js";
+import type * as confidentialite from "../confidentialite.js";
+import type * as dashboard from "../dashboard.js";
 import type * as domain_cycles from "../domain/cycles.js";
+import type * as domain_dashboard from "../domain/dashboard.js";
 import type * as domain_finance from "../domain/finance.js";
 import type * as domain_levelCurve from "../domain/levelCurve.js";
 import type * as email_envoyer from "../email/envoyer.js";
@@ -36,10 +40,14 @@ import type {
 } from "convex/server";
 
 declare const fullApi: ApiFromModules<{
+  abonnements: typeof abonnements;
   auth: typeof auth;
   budgets: typeof budgets;
   categories: typeof categories;
+  confidentialite: typeof confidentialite;
+  dashboard: typeof dashboard;
   "domain/cycles": typeof domain_cycles;
+  "domain/dashboard": typeof domain_dashboard;
   "domain/finance": typeof domain_finance;
   "domain/levelCurve": typeof domain_levelCurve;
   "email/envoyer": typeof email_envoyer;

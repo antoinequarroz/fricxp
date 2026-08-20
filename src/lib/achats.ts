@@ -1,4 +1,4 @@
-import Purchases, { LOG_LEVEL } from "react-native-purchases";
+import Purchases, { LOG_LEVEL, type PurchasesPackage } from "react-native-purchases";
 import { Platform } from "react-native";
 
 // RevenueCat, pas Stripe.
@@ -20,14 +20,24 @@ export function initAchats(appUserId?: string) {
   Purchases.configure({ apiKey, appUserID: appUserId });
 }
 
+export async function chargerOffres() {
+  const offres = await Purchases.getOfferings();
+  return offres.current?.availablePackages ?? [];
+}
+
+export async function acheterOffre(offre: PurchasesPackage) {
+  const resultat = await Purchases.purchasePackage(offre);
+  return Boolean(resultat.customerInfo.entitlements.active.pro);
+}
+
 export async function estAbonne(): Promise<boolean> {
   const infos = await Purchases.getCustomerInfo();
-  return Object.keys(infos.entitlements.active).length > 0;
+  return Boolean(infos.entitlements.active.pro);
 }
 
 // Restauration des achats : OBLIGATOIRE chez Apple.
 // Une app sans ce bouton est rejetée.
 export async function restaurerAchats(): Promise<boolean> {
   const infos = await Purchases.restorePurchases();
-  return Object.keys(infos.entitlements.active).length > 0;
+  return Boolean(infos.entitlements.active.pro);
 }

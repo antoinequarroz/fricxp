@@ -108,6 +108,14 @@ export default function ProfilFinancier() {
             {t("profil.description")}
           </Text>
         </View>
+        <View className="gap-3">
+          <Pressable onPress={() => router.push("/(app)/reglages/pro")} className="rounded-lg bg-nuit-900 px-4 py-4">
+            <Text className="font-bold text-white">{t("abonnement.gerer")}</Text>
+          </Pressable>
+          <Pressable onPress={() => router.push("/(app)/reglages/confidentialite")} className="rounded-lg bg-brume-100 px-4 py-4">
+            <Text className="font-bold text-nuit-900">{t("confidentialite.ouvrir")}</Text>
+          </Pressable>
+        </View>
         <View className="gap-3 rounded-lg bg-brume-100 p-4">
           <Text className="font-bold text-nuit-900">
             {t("profil.devise", { devise: currency.devise })}

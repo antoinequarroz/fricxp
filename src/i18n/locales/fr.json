@@ -196,9 +196,112 @@
     "confirme": "Tes nouvelles estimations sont enregistrées.",
     "erreur": "Les anciennes valeurs restent actives. Vérifie les champs puis réessaie."
   },
+  "dashboard": {
+    "actualise": "Mis à jour {{date}}",
+    "nonRenseigne": "À compléter",
+    "statistiques": "Voir mes statistiques",
+    "vide": {
+      "titre": "Construis ta première vue d’ensemble",
+      "corps": "Ajoute une transaction, un budget, un objectif ou ton patrimoine. Tes vraies données apparaîtront ici."
+    },
+    "resume": {
+      "titre": "Vue d’ensemble",
+      "budget": "Budget du mois",
+      "budgetValeur": "{{depense}} sur {{plafond}}",
+      "objectif": "Objectif prioritaire",
+      "patrimoine": "Patrimoine net",
+      "niveau": "Financial Level",
+      "niveauValeur": "Niveau {{niveau}}"
+    },
+    "stats": {
+      "titre": "Tes statistiques",
+      "repartition": "Répartition des dépenses",
+      "evolution": "Évolution mensuelle",
+      "tauxEpargne": "Taux d’épargne du mois",
+      "patrimoine": "Évolution du patrimoine",
+      "moisValeurs": "Revenus {{revenus}} · dépenses {{depenses}}",
+      "pourcentage": "{{valeur}} %",
+      "indisponible": "Pas encore calculable",
+      "explication": "Calcul : (revenus − dépenses) ÷ revenus, à partir de {{revenus}} de revenus et {{depenses}} de dépenses confirmées ce mois.",
+      "vide": "Pas encore assez de données confirmées.",
+      "avertissement": "Ces repères décrivent uniquement les données enregistrées dans FricXp. Ils ne constituent pas un conseil financier."
+    }
+  },
   "abonnement": {
     "titre": "FricXp Pro",
     "gerer": "Gérer mon abonnement",
-    "restaurer": "Restaurer mes achats"
+    "restaurer": "Restaurer mes achats",
+    "description": "Débloque plus de possibilités tout en gardant tes données si tu reviens à l’offre gratuite.",
+    "comparaisonTitre": "Gratuit ou Pro",
+    "avantages": { "objectifs": "Objectifs illimités avec Pro", "statistiques": "Statistiques avancées avec Pro", "missions": "Missions personnalisées avec Pro", "historique": "Historique complet avec Pro" },
+    "avenir": { "ia": "IA", "automatisations": "Automatisations", "openBanking": "Open Banking" },
+    "aVenir": "à venir",
+    "conditions": "Le prix affiché est celui du store. L’abonnement se renouvelle automatiquement après l’essai de 7 jours et peut être annulé dans les réglages Apple ou Google avant le renouvellement.",
+    "achatEnCours": "Validation de l’achat en cours…",
+    "achatConfirme": "FricXp Pro est maintenant actif.",
+    "achatAnnule": "Aucun achat n’a été effectué.",
+    "restaure": "Tes achats ont été restaurés et Pro est actif.",
+    "rienARestaurer": "Aucun abonnement actif n’a été trouvé pour ce compte store.",
+    "aucuneOffre": "Les offres du store sont indisponibles. La version gratuite reste utilisable.",
+    "horsLigne": "En cas de coupure, ce statut est accepté jusqu’au {{date}}, pendant 72 heures au maximum.",
+    "statuts": { "gratuit": "Offre gratuite", "essai": "Essai Pro actif", "pro": "Pro actif", "grace": "Pro conservé pendant la période de grâce", "expire": "Pro expiré — les données au-delà des limites gratuites restent en lecture seule" },
+    "erreurs": { "offres": "Impossible de charger les offres ou de synchroniser Pro. Réessaie plus tard.", "achat": "L’achat n’a pas abouti. Aucun second achat ne sera lancé automatiquement.", "restauration": "La restauration n’a pas abouti. Tu peux la relancer sans risque de double débit." }
+  },
+  "confidentialite": {
+    "ouvrir": "Exporter ou supprimer mes données", "titre": "Tes données, ton contrôle", "description": "Exporte tes informations ou programme la suppression de ton compte après avoir confirmé ton identité.",
+    "reauthTitre": "Confirmer ton identité", "reauthAction": "Confirmer avec mon mot de passe", "reauthFaite": "Identité confirmée", "reauthRequise": "Confirme d’abord ton identité avec ton mot de passe.", "reauthErreur": "Le mot de passe ne correspond pas. Aucune action sensible n’a été lancée.", "reauthConfirmee": "Ton identité est confirmée pour cette action.",
+    "exportTitre": "Exporter mes données", "exportDescription": "Le CSV contient tes données financières. Le JSON contient l’ensemble des données du compte. L’accès expire après 24 heures et le contenu n’est pas envoyé dans les logs ou notifications.", "csv": "Demander le CSV", "json": "Demander le JSON", "exportPret24h": "Ton export est prêt et restera accessible pendant 24 heures au maximum.", "exportErreur": "L’export n’a pas été généré. Tu peux réessayer.", "telecharger": "Ouvrir {{nom}}",
+    "suppressionTitre": "Programmer la suppression", "suppressionDescription": "Ton compte devient inaccessible immédiatement. Tu peux le récupérer pendant 7 jours. Après ce délai, la suppression définitive est programmée et les sauvegardes sont purgées sous 30 jours.", "abonnementActif": "Ton abonnement store est actif. Supprimer le compte ne l’annule pas : annule-le séparément dans les réglages Apple ou Google.", "confirmationLabel": "Écris SUPPRIMER pour confirmer", "supprimer": "Rendre mon compte inaccessible", "suppressionDemandee": "Ton compte est suspendu. La suppression est prévue le {{date}}.", "suppressionErreur": "La demande n’a pas abouti : ton compte reste accessible.",
+    "suspenduTitre": "Compte en attente de suppression", "suspenduDescription": "Tes données sont bloquées. Tu peux récupérer ton compte jusqu’au {{date}}. Ensuite, la suppression définitive sera programmée.", "recuperer": "Récupérer mon compte", "recuperationErreur": "Le compte n’a pas pu être récupéré. Réessaie avant la fin du délai."
+  },
+  "settings": {
+    "back": "Retour",
+    "notifications": "Notifications",
+    "support": "Aide et confidentialité"
+  },
+  "notifications": {
+    "title": "Notifications utiles",
+    "description": "Choisis seulement les rappels qui t’aident. La permission système sera demandée après ton premier choix.",
+    "empty": "Aucun rappel n’est actif. Active celui qui te serait vraiment utile.",
+    "options": {
+      "weeklyReminder": {
+        "title": "Rappel hebdomadaire",
+        "body": "Une invitation douce chaque lundi à 18 h."
+      },
+      "missionDeadline": {
+        "title": "Mission proche de l’échéance",
+        "body": "Un rappel positif pour reprendre une mission à temps."
+      },
+      "progressReached": {
+        "title": "Objectif ou niveau franchi",
+        "body": "Une notification pour célébrer ta progression."
+      }
+    },
+    "denied": "Les notifications sont refusées dans le système. Tout le reste de FricXp continue de fonctionner.",
+    "openSettings": "Ouvrir les réglages système",
+    "error": "Le rappel n’a pas été modifié. Réessaie sans risque de doublon.",
+    "privacy": "Les notifications ne contiennent jamais de montant, catégorie, transaction ou patrimoine."
+  },
+  "support": {
+    "title": "Aide et télémétrie",
+    "description": "Trouve de l’aide tout en gardant le contrôle de ce que tu partages.",
+    "faqTitle": "Questions fréquentes",
+    "faqBody": "Pour un souci de connexion, vérifie d’abord ton réseau et la version de l’app. Tes données financières ne sont jamais nécessaires pour diagnostiquer un problème technique.",
+    "sharedTitle": "Informations jointes au message",
+    "sharedDescription": "Vérifie ces informations techniques avant de choisir de les transmettre :",
+    "excluded": "Exclus automatiquement : e-mail, montants, transactions, patrimoine et textes financiers.",
+    "copy": "Copier ou partager",
+    "contact": "Contacter l’assistance",
+    "mailSubject": "Demande d’aide FricXp",
+    "analyticsTitle": "Analytics produit pseudonymes",
+    "analyticsBody": "Mesure uniquement l’onboarding, les missions et l’activation d’un abonnement. Tu peux la désactiver sans effet sur l’app.",
+    "privacy": "Politique de confidentialité",
+    "processorsTitle": "Sous-traitants techniques",
+    "processors": "Convex (données applicatives), Sentry UE (erreurs sans PII), PostHog UE (analytics pseudonymes, si activés), Resend (e-mails transactionnels) et RevenueCat (abonnements). Rétention analytics : 13 mois, puis agrégation anonyme."
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "dataTitle": "Tes données restent les tiennes",
+    "dataBody": "FricXp utilise tes données pour fournir le service, sécuriser ton compte et afficher ta progression. Les données financières ne sont jamais jointes au support ni envoyées dans la télémétrie. Tu peux désactiver les analytics produit à tout moment sans perdre de fonctionnalité."
   }
 }

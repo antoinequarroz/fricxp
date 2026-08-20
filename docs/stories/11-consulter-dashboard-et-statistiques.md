@@ -1,6 +1,6 @@
 # 11 — Consulter son dashboard et ses statistiques
 
-Statut : à faire
+Statut : en cours
 Taille : L
 Dépend de : 04, 05, 06, 07, 08, 09
 

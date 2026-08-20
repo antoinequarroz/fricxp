@@ -1,6 +1,6 @@
 # 13 — S'abonner à FricXp Pro
 
-Statut : à faire
+Statut : en cours
 Taille : L
 Dépend de : 01, 06, 11
 

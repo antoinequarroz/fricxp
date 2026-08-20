@@ -1,4 +1,5 @@
 import { DashboardGamification } from "../../components/gamification/dashboard-gamification";
+import { DashboardSummary } from "../../components/dashboard/dashboard-summary";
 import { router } from "expo-router";
 import { useTranslation } from "react-i18next";
 import { Pressable, ScrollView, Text, View } from "react-native";
@@ -35,7 +36,28 @@ export default function Accueil() {
             </Text>
           </Pressable>
         </View>
+        <View className="flex-row flex-wrap gap-3">
+          <Pressable
+            accessibilityRole="button"
+            onPress={() => router.push("/(app)/reglages/notifications")}
+            className="min-h-11 justify-center rounded-lg bg-brume-100 px-4 py-3"
+          >
+            <Text className="font-bold text-nuit-900">
+              {t("settings.notifications")}
+            </Text>
+          </Pressable>
+          <Pressable
+            accessibilityRole="button"
+            onPress={() => router.push("/(app)/reglages/support")}
+            className="min-h-11 justify-center rounded-lg bg-brume-100 px-4 py-3"
+          >
+            <Text className="font-bold text-nuit-900">
+              {t("settings.support")}
+            </Text>
+          </Pressable>
+        </View>
         <DashboardGamification />
+        <DashboardSummary />
         <View className="gap-3">
           <Text className="text-xl font-extrabold text-nuit-900">
             {t("gamification.dashboard.raccourcis")}

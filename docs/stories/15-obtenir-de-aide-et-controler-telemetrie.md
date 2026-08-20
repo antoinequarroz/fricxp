@@ -1,6 +1,6 @@
 # 15 — Obtenir de l'aide et contrôler la télémétrie
 
-Statut : à faire
+Statut : en cours
 Taille : M
 Dépend de : 01
 

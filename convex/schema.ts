@@ -82,6 +82,20 @@ export default defineSchema({
     .index("by_profil", ["profilId"])
     .index("by_revenuecat_customer", ["revenueCatCustomerId"]),
 
+  exportsDonnees: defineTable({
+    profilId: v.id("profils"),
+    format: v.union(v.literal("csv"), v.literal("json")),
+    demandeLe: v.number(),
+    expireLe: v.number(),
+  }).index("by_profil", ["profilId"]),
+
+  demandesSuppression: defineTable({
+    profilId: v.id("profils"),
+    demandeeLe: v.number(),
+    suppressionPrevueLe: v.number(),
+    annuleeLe: v.optional(v.number()),
+  }).index("by_profil", ["profilId"]),
+
   categories: defineTable({
     profilId: v.id("profils"),
     nom: v.string(),

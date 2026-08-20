@@ -21,22 +21,6 @@ export function DashboardGamification() {
   const mission = missions[0];
   return (
     <View className="gap-5">
-      <LevelCard
-        niveau={progression.level}
-        xpTotal={progression.totalXp}
-        xpDansNiveau={progression.xpIntoLevel}
-        xpPourNiveau={progression.xpForNextLevel}
-        xpRestants={progression.xpRemaining}
-      />
-      <Pressable
-        accessibilityRole="button"
-        onPress={() => router.push("/(app)/progression")}
-        className="min-h-11 items-center justify-center rounded-lg bg-brume-100 px-4 py-3"
-      >
-        <Text className="font-bold text-nuit-900">
-          {t("gamification.dashboard.progression")}
-        </Text>
-      </Pressable>
       {mission ? (
         <Pressable
           accessibilityRole="button"
@@ -80,6 +64,22 @@ export function DashboardGamification() {
           </Text>
         </Pressable>
       )}
+      <LevelCard
+        niveau={progression.level}
+        xpTotal={progression.totalXp}
+        xpDansNiveau={progression.xpIntoLevel}
+        xpPourNiveau={progression.xpForNextLevel}
+        xpRestants={progression.xpRemaining}
+      />
+      <Pressable
+        accessibilityRole="button"
+        onPress={() => router.push("/(app)/progression")}
+        className="min-h-11 items-center justify-center rounded-lg bg-brume-100 px-4 py-3"
+      >
+        <Text className="font-bold text-nuit-900">
+          {t("gamification.dashboard.progression")}
+        </Text>
+      </Pressable>
     </View>
   );
 }

@@ -1,6 +1,6 @@
 # 12 — Recevoir des notifications utiles
 
-Statut : à faire
+Statut : en cours
 Taille : M
 Dépend de : 06, 08, 09
 
