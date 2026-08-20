@@ -42,15 +42,159 @@
     "horsLigne": {
       "titre": "Tu es hors ligne",
       "corps": "Les informations affichées peuvent ne pas être à jour."
+    },
+    "interdit": {
+      "titre": "Cet espace n’est pas accessible",
+      "corps": "Reconnecte-toi pour retrouver tes données en toute sécurité."
     }
   },
   "auth": {
-    "connexion": "Connexion",
+    "connexion": {
+      "titre": "Heureux de te revoir",
+      "description": "Connecte-toi pour retrouver ta progression financière.",
+      "motDePasseOublie": "Mot de passe oublié ?",
+      "creerCompte": "Je n’ai pas encore de compte"
+    },
     "seConnecter": "Se connecter",
     "seDeconnecter": "Se déconnecter",
+    "nom": "Prénom ou nom",
     "email": "Adresse e-mail",
     "motdepasse": "Mot de passe",
-    "supprimerCompte": "Supprimer mon compte"
+    "supprimerCompte": "Supprimer mon compte",
+    "retourConnexion": "Retour à la connexion",
+    "inscription": {
+      "titre": "Commence à progresser",
+      "description": "Crée ton espace personnel. Tu gardes toujours le contrôle de tes données.",
+      "action": "Créer mon compte",
+      "dejaCompte": "J’ai déjà un compte",
+      "age": "Je confirme avoir au moins 18 ans.",
+      "confidentialite": "Lire la politique de confidentialité"
+    },
+    "verification": {
+      "titre": "Vérifie ton adresse e-mail",
+      "description": "Nous avons envoyé un lien à {{email}}. Ouvre-le pour sécuriser ton compte.",
+      "tonAdresse": "ton adresse e-mail",
+      "renvoyer": "Renvoyer l’e-mail",
+      "renvoye": "Un nouvel e-mail vient de partir. Pense à vérifier tes courriers indésirables."
+    },
+    "recuperation": {
+      "titre": "Retrouve ton compte",
+      "description": "Indique ton adresse. Si un compte correspond, tu recevras un lien de réinitialisation.",
+      "action": "Recevoir le lien",
+      "confirme": "Si un compte correspond à cette adresse, le lien arrivera dans quelques minutes."
+    },
+    "reinitialisation": {
+      "titre": "Choisis un nouveau mot de passe",
+      "description": "Utilise au moins 8 caractères et évite un mot de passe déjà utilisé ailleurs.",
+      "nouveauMotDePasse": "Nouveau mot de passe",
+      "action": "Enregistrer le mot de passe",
+      "confirme": "Ton mot de passe est à jour. Tu peux maintenant te connecter.",
+      "lienInvalide": "Ce lien est incomplet ou a expiré. Demande un nouveau lien."
+    },
+    "validation": {
+      "nomRequis": "Indique le nom à afficher.",
+      "emailRequis": "Indique ton adresse e-mail.",
+      "emailInvalide": "Cette adresse e-mail semble incomplète.",
+      "motDePasseRequis": "Indique ton mot de passe.",
+      "motDePasseCourt": "Utilise au moins 8 caractères.",
+      "ageRequis": "Confirme que tu as au moins 18 ans pour créer un compte."
+    },
+    "erreurs": {
+      "identifiants": "L’adresse e-mail ou le mot de passe ne correspond pas.",
+      "emailNonVerifie": "Vérifie ton adresse e-mail avant de continuer.",
+      "compteExistant": "Un compte utilise déjà cette adresse. Essaie de te connecter.",
+      "tropDeTentatives": "Trop de tentatives rapprochées. Attends un instant puis réessaie.",
+      "inconnue": "La demande n’a pas abouti. Vérifie ta connexion puis réessaie."
+    },
+    "confidentialite": {
+      "titre": "Tes données restent les tiennes",
+      "description": "Résumé de la politique de confidentialité de FricXp.",
+      "resume": "FricXp utilise tes données pour fournir le service, sécuriser ton compte et afficher ta progression. Les données financières ne sont jamais envoyées dans la télémétrie. Tu peux demander leur export ou supprimer ton compte depuis les réglages. Le texte juridique complet sera publié avant la mise en production.",
+      "retour": "Retour à l’inscription"
+    }
+  },
+  "finance": {
+    "validation": {
+      "montant": "Indique un montant positif avec deux décimales au maximum.",
+      "montantPositif": "Indique un montant supérieur à zéro."
+    }
+  },
+  "onboarding": {
+    "progression": "Étape {{step}} sur {{total}}",
+    "devise": "Devise du compte",
+    "chf": "CHF — franc suisse",
+    "rythme": "À quel rythme reçois-tu tes revenus ?",
+    "revenu": "Revenu net approximatif en CHF",
+    "depenses": "Dépenses fixes mensuelles en CHF",
+    "epargne": "Épargne actuelle en CHF",
+    "patrimoine": "Patrimoine net actuel en CHF",
+    "objectif": "Ton objectif prioritaire",
+    "cible": "Montant cible en CHF",
+    "facultatif": "Facultatif",
+    "exempleMontant": "Exemple fictif : 2 500",
+    "exempleObjectif": "Exemple fictif : constituer une réserve",
+    "donneesFictives": "Les exemples sont fictifs. Une estimation suffit et tu pourras la modifier plus tard.",
+    "continuer": "Continuer",
+    "terminer": "Voir mon premier niveau",
+    "passer": "Passer cette étape facultative",
+    "erreur": "L’étape n’a pas été enregistrée. Tes réponses sont conservées : tu peux réessayer.",
+    "validation": {
+      "objectif": "Décris brièvement ton objectif prioritaire."
+    },
+    "rythmes": {
+      "mensuel": "Chaque mois",
+      "bimensuel": "Deux fois par mois",
+      "hebdomadaire": "Chaque semaine",
+      "irregulier": "De façon irrégulière"
+    },
+    "etapes": {
+      "devise": {
+        "titre": "Posons les bases",
+        "description": "Le CHF est la devise unique de ton compte au lancement."
+      },
+      "revenu": {
+        "titre": "Tes revenus",
+        "description": "Indique une moyenne nette. Une estimation réaliste est suffisante."
+      },
+      "depenses": {
+        "titre": "Tes dépenses fixes",
+        "description": "Regroupe ici loyer, assurances, abonnements et autres charges régulières."
+      },
+      "patrimoine": {
+        "titre": "Ton point de départ",
+        "description": "Ces deux montants sont facultatifs. Les ignorer ne bloque pas ta progression."
+      },
+      "objectif": {
+        "titre": "Ta prochaine victoire",
+        "description": "Choisis un objectif concret qui compte pour toi."
+      }
+    },
+    "resultat": {
+      "titre": "Ton parcours est prêt",
+      "description": "Ton niveau est un point de départ, pas un jugement. Il progressera avec tes actions utiles.",
+      "reveler": "Créer mon parcours",
+      "encouragement": "Chaque petit pas compte. Tu ne perdras jamais un niveau déjà acquis.",
+      "missions": "Tes trois premières missions",
+      "transaction": "Enregistrer une première transaction",
+      "budget": "Créer un premier budget",
+      "objectif": "Commencer ton objectif d’épargne",
+      "dashboard": "Découvrir mon dashboard",
+      "erreur": "Ton parcours n’a pas encore pu être créé. Réessaie sans ressaisir tes réponses."
+    }
+  },
+  "profil": {
+    "titre": "Profil financier",
+    "description": "Ajuste tes estimations pour garder des missions pertinentes. Les périodes closes ne sont pas réécrites.",
+    "ouvrir": "Modifier mon profil financier",
+    "retour": "Retour",
+    "devise": "Devise actuelle : {{devise}}",
+    "deviseHistorique": "Un historique existe. La devise actuelle doit être conservée, sauf remise à zéro explicite et sécurisée de l’historique.",
+    "deviseSansHistorique": "Aucun historique financier n’empêche encore une future remise à zéro de la devise.",
+    "pasConversion": "FricXp ne convertit jamais automatiquement les anciens montants.",
+    "nonRenseigne": "Non renseigné — facultatif",
+    "enregistrer": "Enregistrer mes modifications",
+    "confirme": "Tes nouvelles estimations sont enregistrées.",
+    "erreur": "Les anciennes valeurs restent actives. Vérifie les champs puis réessaie."
   },
   "abonnement": {
     "titre": "FricXp Pro",

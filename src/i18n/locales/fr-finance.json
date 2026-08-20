@@ -1,0 +1,74 @@
+{
+  "finance": {
+    "common": {
+      "loading": "Chargement de vos données…",
+      "retry": "Réessayer",
+      "offline": "Vous êtes hors ligne. Les dernières données restent consultables, mais les modifications attendent votre retour en ligne.",
+      "writeError": "La modification n’a pas été enregistrée. Vos valeurs sont conservées.",
+      "save": "Enregistrer",
+      "delete": "Supprimer",
+      "more": "Afficher plus",
+      "edit": "Modifier",
+      "forbiddenTitle": "Accès impossible",
+      "forbiddenBody": "Ces données financières appartiennent uniquement à leur propriétaire."
+    },
+    "validation": {
+      "required": "Complétez les champs requis avec des valeurs valides."
+    },
+    "fields": {
+      "amount": "Montant",
+      "category": "Catégorie",
+      "note": "Note facultative",
+      "limit": "Enveloppe mensuelle",
+      "name": "Nom",
+      "target": "Montant cible",
+      "initial": "Montant déjà épargné",
+      "label": "Libellé",
+      "value": "Valeur actuelle"
+    },
+    "transactions": {
+      "title": "Transactions",
+      "add": "Ajouter",
+      "depense": "Dépense",
+      "revenu": "Revenu",
+      "emptyTitle": "Votre suivi commence ici",
+      "emptyBody": "Ajoutez un revenu ou une dépense pour obtenir une vue fidèle de votre mois.",
+      "undo": "Transaction supprimée — Annuler"
+    },
+    "budgets": {
+      "title": "Budgets",
+      "add": "Créer",
+      "emptyTitle": "Aucune enveloppe ce mois-ci",
+      "emptyBody": "Créez une enveloppe par catégorie pour suivre vos dépenses sans pression.",
+      "threshold": {
+        "sous_50": "{{percentage}} % utilisé — vous avez de la marge.",
+        "cinquante": "{{percentage}} % utilisé — votre budget avance comme prévu.",
+        "quatre_vingts": "{{percentage}} % utilisé — regardez les prochaines dépenses prévues.",
+        "atteint": "{{percentage}} % utilisé — choisissez une prochaine action réaliste, sans pénalité."
+      }
+    },
+    "objectifs": {
+      "title": "Objectifs d’épargne",
+      "add": "Créer",
+      "emptyTitle": "Un projet à faire grandir ?",
+      "emptyBody": "Définissez un premier objectif et progressez à votre rythme.",
+      "limitError": "L’objectif n’a pas été créé. L’offre gratuite permet un objectif actif.",
+      "positive": "Un retard ne retire jamais d’XP et ne remet pas votre progression en cause.",
+      "status": {
+        "actif": "Objectif actif",
+        "suspendu": "Objectif en pause",
+        "cloture": "Objectif atteint ou clôturé"
+      }
+    },
+    "patrimoine": {
+      "title": "Patrimoine",
+      "add": "Ajouter",
+      "net": "Patrimoine net",
+      "summary": "Actifs {{assets}} · Dettes {{debts}}",
+      "actif": "Actif",
+      "dette": "Dette",
+      "emptyTitle": "Votre patrimoine en un coup d’œil",
+      "emptyBody": "Ajoutez vos actifs et dettes manuellement. Vous pourrez les mettre à jour à tout moment."
+    }
+  }
+}

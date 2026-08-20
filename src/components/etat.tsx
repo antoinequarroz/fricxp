@@ -58,3 +58,17 @@ export function HorsLigne() {
     </View>
   );
 }
+
+export function Interdit() {
+  const { t } = useTranslation();
+  return (
+    <View className="flex-1 items-center justify-center gap-2 px-8">
+      <Text className="text-lg font-bold text-nuit-900">
+        {t("etats.interdit.titre")}
+      </Text>
+      <Text className="text-center text-brume-600">
+        {t("etats.interdit.corps")}
+      </Text>
+    </View>
+  );
+}

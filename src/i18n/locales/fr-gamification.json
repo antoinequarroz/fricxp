@@ -1,0 +1,75 @@
+{
+  "gamification": {
+    "dashboard": {
+      "missions": "Voir toutes mes missions",
+      "progression": "Ouvrir ma progression",
+      "raccourcis": "Gérer mes finances",
+      "transactions": "Transactions",
+      "budgets": "Budgets",
+      "objectifs": "Objectifs",
+      "patrimoine": "Patrimoine",
+      "aucuneMission": "Tes prochaines missions seront proposées ici."
+    },
+    "commun": {
+      "retour": "Retour",
+      "reessayer": "Réessayer",
+      "xp": "+{{xp}} XP"
+    },
+    "missions": {
+      "titre": "Mes missions",
+      "sousTitre": "Des actions simples pour avancer à ton rythme.",
+      "ouvrirProgression": "Voir ma progression",
+      "actualiser": "Actualiser les missions",
+      "actualisation": "Mise à jour…",
+      "valider": "J’ai terminé",
+      "remplacer": "Choisir une autre mission",
+      "remplacementConfirme": "Une nouvelle mission t’attend.",
+      "validationConfirmee": "Mission confirmée, bravo pour cette action.",
+      "erreur": "La mise à jour n’a pas pu être confirmée. Tes XP n’ont pas changé.",
+      "videTitre": "Tes prochaines missions arrivent",
+      "videCorps": "Termine ton onboarding ou actualise cet écran pour recevoir des actions adaptées.",
+      "quotidienne": "Mission du jour",
+      "mensuelle": "Mission du mois",
+      "progression": "Progression : {{actuel}} sur {{cible}}",
+      "echeance": "À terminer avant le {{date}}",
+      "termineeCycle": "Terminée pour ce cycle",
+      "accessibilite": "{{type}} : {{titre}}. Progression {{actuel}} sur {{cible}}. Récompense {{xp}} XP.",
+      "definitions": {
+        "premiere-transaction": "Enregistre ta première transaction",
+        "premier-budget": "Crée ton premier budget",
+        "premier-objectif": "Crée ton premier objectif d’épargne",
+        "enregistrer-transaction": "Note une transaction aujourd’hui",
+        "tenir-budget": "Mets en place un budget ce mois-ci",
+        "avancer-objectif": "Fais avancer un objectif d’épargne",
+        "bilan-mensuel": "Prends un moment pour ton bilan mensuel",
+        "education-remplacement-quotidienne": "Découvre une astuce financière utile",
+        "education-remplacement-mensuelle": "Fais le point sur une habitude financière"
+      }
+    },
+    "progression": {
+      "titre": "Ma progression",
+      "sousTitre": "Chaque action utile compte, sans comparaison avec les autres.",
+      "niveau": "Niveau financier {{niveau}}",
+      "xpTotal": "{{xp}} XP confirmés",
+      "xpRestants": "Encore {{xp}} XP avant le niveau {{niveau}}",
+      "niveauMaximum": "Tu continues à accumuler de l’XP à ton rythme.",
+      "jauge": "Progression du niveau : {{pourcentage}} %",
+      "streakTitre": "Régularité hebdomadaire",
+      "streakCourant": "{{semaines}} semaine(s) active(s)",
+      "streakMeilleur": "Meilleure série : {{semaines}} semaine(s)",
+      "streakActif": "Une action utile est déjà confirmée cette semaine.",
+      "streakInactif": "Une petite action cette semaine suffit pour continuer.",
+      "achievementsTitre": "Jalons",
+      "acquis": "Acquis",
+      "aDecouvrir": "À découvrir",
+      "erreur": "Ta dernière progression confirmée reste enregistrée. Réessaie la synchronisation.",
+      "vide": "Valide une première mission pour commencer à gagner de l’XP.",
+      "achievements": {
+        "premier_budget": "Premier budget",
+        "premiere_mission": "Première mission",
+        "premier_objectif": "Objectif atteint",
+        "quatre_semaines": "Quatre semaines actives"
+      }
+    }
+  }
+}
